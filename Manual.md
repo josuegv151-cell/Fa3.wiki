@@ -28,7 +28,7 @@ Una vez que tengamos el módulo lo que haremos será copiar el código del archi
 
 Configuración:
 
-Ya con el codigo en nuestro modulo solo nos hace falta modificar 2 cosas, 
+Ya con el codigo en nuestro modulo solo nos hace falta modificar 3 cosas, 
 
 la primera será modificar la ruta por la que nosotros usemos para nuestros archivos
 
@@ -39,4 +39,9 @@ la segunda será modificar el nombre de nuestra hoja, tiene el nombre por defect
 debe cambiarse en las dos secciones donde se declara la variable de la hoja
 
 <img width="432" height="50" alt="image" src="https://github.com/user-attachments/assets/48b39901-8a38-4a43-88cd-f1fc5f5184e5" />
+
+Y la tercera será el tipo de archivo a seleccionar, debe agregar el punto de la terminación del archivo especifico
+
+<img width="664" height="74" alt="image" src="https://github.com/user-attachments/assets/f93dca8c-6e3d-41dc-8d9a-608b056e607b" />
+
 
